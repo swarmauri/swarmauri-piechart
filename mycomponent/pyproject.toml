@@ -7,13 +7,13 @@ requires = [
 build-backend = "hatchling.build"
 
 [project]
-name = "gradio_mycomponent"
+name = "swarmauri-gradio-piechart"
 version = "0.0.1"
 description = "Pie Chart Component"
 readme = "README.md"
 license = "apache-2.0"
 requires-python = ">=3.10"
-authors = [{ name = "YOUR NAME", email = "YOUREMAIL@domain.com" }]
+authors = [{ name = "Jacob Stewart", email = "jacob@swarmauri.com" }]
 keywords = ["gradio-custom-component", "gradio-template-SimpleTextbox", "custom component", "gradio", "svelte", "pie chart"]
 # Add dependencies here
 dependencies = ["gradio>=6.32.0,<7.0"]
@@ -43,7 +43,7 @@ classifiers = [
 dev = ["build", "twine"]
 
 [tool.hatch.build]
-artifacts = ["/backend/gradio_mycomponent/templates", "*.pyi"]
+artifacts = ["/backend/swarmauri_gradio_piechart/templates", "*.pyi"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["/backend/gradio_mycomponent"]
+packages = ["/backend/swarmauri_gradio_piechart"]

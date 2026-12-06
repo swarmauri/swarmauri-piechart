@@ -1,5 +1,5 @@
 {
-  "name": "gradio_mycomponent",
+  "name": "@swarmauri/gradio-piechart",
   "version": "0.2.12",
   "description": "Gradio UI packages",
   "type": "module",

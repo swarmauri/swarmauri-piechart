@@ -1,6 +1,6 @@
 
 import gradio as gr
-from gradio_mycomponent import MyComponent
+from swarmauri_gradio_piechart import MyComponent
 
 
 example = MyComponent().example_value()
