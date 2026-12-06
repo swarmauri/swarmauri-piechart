@@ -1,6 +1,6 @@
 ---
 tags: [gradio-custom-component, SimpleTextbox, custom component, gradio, svelte, pie chart]
-title: gradio_mycomponent
+title: swarmauri_gradio_piechart
 short_description: Pie Chart Component
 colorFrom: blue
 colorTo: yellow
@@ -9,7 +9,7 @@ pinned: false
 app_file: space.py
 ---
 
-# gradio_mycomponent
+# swarmauri_gradio_piechart
 
 You can auto-generate documentation for your custom component with the `gradio cc docs` command.
 You can also edit this file however you like.
